@@ -94,3 +94,7 @@ Nope. The author won't produce a version of this mod for any other version than 
 #### 20. Can you make it for 1.8 then?  
   
 When the time is right, and the stars align just fine, and the mighty emerald dragon awakes from its slumber, yes.
+
+#### 21. How can i get a Adventure Backpack Cape? 
+  
+Currently there is no way of getting it, but if you help within the mod @runescapejon will reward you with one
