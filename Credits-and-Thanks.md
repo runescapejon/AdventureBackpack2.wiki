@@ -1,5 +1,5 @@
 ## CREDITS
-## **THIS MOD WAS ORIGINALLY MADE BY [@Darkona] (https://github.com/Darkona/AdventureBackpack) **
+## **THIS MOD WAS ORIGINALLY MADE BY [@Darkona] (https://github.com/Darkona/AdventureBackpack2) **
 
 This mod was originally designed after [this planetminecraft post by Sabertooth: Adventure Backpack Mod Idea](http://www.planetminecraft.com/blog/adventure-backpack-mod-idea/).  
 The rendering of the tanks is only possible thanks to the always amazing [chickenbones](http://www.chickenbones.craftsaddle.org/Pages/links.html).  
