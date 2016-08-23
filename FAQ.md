@@ -25,7 +25,7 @@ Because this mod is not compatible with the Player API, or any mod that uses it.
 
 #### 3. Where do I report a problem/bug/new feature request?  
   
-At the handy dandy Github's [Issue Tracker](https://github.com/Darkona/AdventureBackpack2/issues) 
+At the handy dandy Github's [Issue Tracker](https://github.com/runescapejon/AdventureBackpack2/issues) 
 
 #### 4. I'm a mod developer. Can I use your code for stuff?  
   
@@ -45,11 +45,11 @@ Because making a mod is not an exact science, and software development is a long
 Yes, of course you can. You can fork the repository and submit pull requests for fixing bugs, adding new enhancements or features. 
   
 #### 8. I have no coding experience, can I do something else?  
-The author does only speak two languages, so you can add translations. He is also a very not good artist overall, so help with textures is appreciatted. Suggestions on features (that make sense) and general feedback are always welcome. The author reserves the authority of deciding which of those make it into the mod, though.  
+The author does only speak two languages, so you can add translations. He is also a very not good artist overall, so help with textures is appreciated. Suggestions on features (that make sense) and general feedback are always welcome. The author reserves the authority of deciding which of those make it into the mod, though.  
   
-#### 9. What is the airspeed velocity of an unladen swallow?  
-  
-What you mean, african or european swallow?  
+#### 9. Why did i continue this mod?
+i continue this mod because i original making fixes for my server/modpacks only, 
+then i decide to make it public for anyone instead of exclusive for servers/modpacks
   
 #### 10. Can you make X backpack do X thing?  
   
@@ -57,7 +57,7 @@ Only if it makes sense.
   
 #### 11. Who is this "author" guy anyway?
   
-You can follow him [@Darkona](https://twitter.com/Darkona) in Twitter. He does not tweet much these days, but you can see whenever he pushes new changes to the mod. His name is Javier.  
+You can follow him [@Darkona](https://twitter.com/Darkona) in Twitter. He does not tweet much these days, but you can see whenever he pushes new changes to the mod. His name is Javier. Also is he original developer for this Adventure Backpack mod. You can follow [@runescapejon](https://twitter.com/runescapejon) he keep this mod continue to make fixes and and new updates
   
 #### 12. Javier is a stupid name.  
   
@@ -77,7 +77,7 @@ The author has a personal problem (read: the burning hate of a million suns) wit
   
 #### 16. I hate your mod, it sucks!  
   
-Why are you using it, then? The fact you are using it and are giving feedback, althrough negative, shows you care. The author would like to give you a hug and tell you it's going to be all right. Please be kind and tell the author how it could improve, you might actually have a point!  
+Why are you using it, then? The fact you are using it and are giving feedback, although negative, shows you care. The author would like to give you a hug and tell you it's going to be all right. Please be kind and tell the author how it could improve, you might actually have a point!  
   
 #### 17. What is the meaning of Life, the Universe and Everything?  
   
