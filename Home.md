@@ -6,7 +6,7 @@
 
 Adventure Backpack adds over 70 different backpacks to Minecraft. They store items and fluids, are inmune to lava and fire, and keep their inventory when dropped. Also they place themselves as a block when the player dies to prevent losing the items inside.
 
-## [DOWNLOADS](http://www.curse.com/mc-mods/minecraft/225063-adventure-backpack)
+## [DOWNLOADS](https://github.com/runescapejon/AdventureBackpack2/releases)
 
 ***
 ### Backpack Utilities
@@ -29,7 +29,7 @@ When placed on the ground, backpacks will emit light if the fluid in any tank em
 ### Backpack Abilities
 
 Certain backpacks have special abilities that can be either passive or triggered. Some backpacks execute their abilities only when placed as a block, while others do so while being worn.
-For an in-depth explanation of each backpack's ability, [go here](https://github.com/Darkona/AdventureBackpack2/wiki/Backpack-Abilities).
+For an in-depth explanation of each backpack's ability, [go here](https://github.com/runescapejon/AdventureBackpack2/wiki/Backpack-Abilities).
 
 ### Machete
 
