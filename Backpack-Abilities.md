@@ -86,5 +86,9 @@ If you are wearing a Creeper Backpack and want to give a friend a good scare, ju
 ### Slime Backpack
 **Ability triggered when worn**  
 When you are wearing the Slime Backpack, whenever you're sprinting slime particles will come at your feet, and your walking will sound slimy. Gross.  
-Additionaly, walking will be slippery, like if you were on ice.  
+Additionally, walking will be slippery, like if you were on ice.  
 At full moon nights, you get a bonus in speed.
+
+### Modded Network 
+**backpack**
+The abilities for this backpack is coming soon ....
