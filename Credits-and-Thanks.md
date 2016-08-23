@@ -1,5 +1,6 @@
 ## CREDITS
-**_THIS MOD WAS ORIGINALLY MADE BY @Darkona _**
+## **THIS MOD WAS ORIGINALLY MADE BY @Darkona **
+
 This mod was originally designed after [this planetminecraft post by Sabertooth: Adventure Backpack Mod Idea](http://www.planetminecraft.com/blog/adventure-backpack-mod-idea/).  
 The rendering of the tanks is only possible thanks to the always amazing [chickenbones](http://www.chickenbones.craftsaddle.org/Pages/links.html).  
 The original model of the backpack, as well as the code for the item rendering over the backpacks was a nice donation of [Copygirl](https://twitter.com/koppeh), creator of [BetterStorage](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1442380-betterstorage-0-11-3-123-wip).  
